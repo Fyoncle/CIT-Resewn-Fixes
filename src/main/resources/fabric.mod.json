@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "citresewnfixes",
+  "version": "${version}",
+  "name": "CIT Resewn Fixes",
+  "description": "Targeted performance improvements for CIT Resewn.",
+  "authors": [
+    "Fyoncle"
+  ],
+  "contributors": [
+    "afoxxvi"
+  ],
+  "contact": {
+    "sources": "https://github.com/Fyoncle/CIT-Resewn-Fixes",
+    "issues": "https://github.com/Fyoncle/CIT-Resewn-Fixes/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/citresewnfixes/icon.png",
+  "environment": "client",
+  "mixins": [
+    "citresewnfixes.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "citresewn": "1.2.2+1.21",
+    "citresewn-defaults": "1.2.2+1.21"
+  }
+}
